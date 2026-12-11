@@ -9,5 +9,34 @@
   "harness_revision": "d1b183641e0034958572fd9d11ea0f424bd7d938",
   "repository": "lean4human/L4H-20261211-020124-4CB4-AsgarliYipConjecture58MaximumCliqueStructure",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "reading": {
+        "en": {
+          "statement": "Let $p$ be an odd prime, let $g$ generate $\\mathbb{F}_{p^4}^{\\times}$, and let $I\\subseteq\\{0,1,\\ldots,p\\}$ satisfy $0\\in I$ and $|I|=(p+1)/2$. If $\\omega(\\operatorname{PP}(p^4,p+1,I))=p^2$, then every maximum clique $A$ in this graph containing both $0$ and $1$ has the form\n$$\nA=\\mathbb{F}_p\\oplus a\\mathbb{F}_p,\\qquad a=g^{(p+1)k}\n$$\nfor some odd integer $k$.",
+          "title": "Maximum cliques in pseudo-Paley graphs in Asgarli–Yip Conjecture 5.8",
+          "value": "Determines the structure of every maximum clique containing zero and one when a graph in this pseudo-Paley family attains the square-root bound."
+        },
+        "zh": {
+          "statement": "设 $p$ 为任意奇素数，$g$ 为 $\\mathbb{F}_{p^4}^{\\times}$ 的任意生成元，且 $I\\subseteq\\{0,1,\\ldots,p\\}$ 满足 $0\\in I$ 和 $|I|=(p+1)/2$。若 $\\omega(\\operatorname{PP}(p^4,p+1,I))=p^2$，则该图中每个同时含有 $0$ 和 $1$ 的最大团 $A$ 都可写成\n$$\nA=\\mathbb{F}_p\\oplus a\\mathbb{F}_p,\\qquad a=g^{(p+1)k},\n$$\n其中 $k$ 是某个奇整数。",
+          "title": "Asgarli–Yip 猜想 5.8 的伪 Paley 图最大团结构",
+          "value": "刻画该族伪 Paley 图达到平方根上界时，每个含零和一的最大团的结构。"
+        }
+      },
+      "source": {
+        "authors": [
+          "Shamil Asgarli",
+          "Chi Hoi Yip"
+        ],
+        "locator": "Section 5.3, Conjecture 5.8, second sentence, page 17.",
+        "path": "README.md",
+        "prior_credit": "Shamil Asgarli and Chi Hoi Yip posed the structural assertion in the second sentence of Conjecture 5.8 and defined the graphs in Definition 1.1.",
+        "revision": "81fc2fba753a513dc36a4efaf4ca35af73649da7",
+        "sha256": "8781daa5ebd6b5cfb1656a1efa9c20c4878b41283de5769d89db96bdad7ff956"
+      },
+      "state": "preparing",
+      "target_digest": "fcae83f3bc49d895a45e80d4c8b95b36c46c9613523f6c44cb03e035a4b62796"
+    }
+  }
 }
